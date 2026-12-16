@@ -1,0 +1,79 @@
+LICENCIA DE USO EDUCATIVO PRIVADO DE ECOGUIDE
+
+Versión 1.0
+Fecha: 16 de diciembre de 2026
+
+AVISO DE DERECHOS DE AUTOR
+
+Copyright (c) 2026 Brayan David Hernandez Ruiz
+Todos los derechos reservados, salvo los permisos expresamente concedidos
+en este documento.
+
+Esta licencia regula el acceso y uso del proyecto EcoGuide, incluidos su
+código fuente, documentación, diseños, imágenes y demás materiales que formen
+parte del proyecto (en adelante, el "Proyecto").
+
+1. PERMISO DE USO
+
+El titular concede al usuario una licencia limitada, personal, revocable,
+intransferible y no exclusiva para acceder al Proyecto, descargarlo y
+reproducir copias únicamente con fines privados de estudio y aprendizaje
+personal, siempre que dicho uso no tenga fines comerciales.
+
+2. USOS QUE REQUIEREN AUTORIZACIÓN
+
+Salvo autorización previa y por escrito del titular, queda prohibido:
+
+a. Publicar, presentar, exponer, proyectar, transmitir o mostrar públicamente
+   el Proyecto o cualquier parte sustancial del mismo.
+b. Distribuir, compartir, sublicenciar, vender, alquilar o poner el Proyecto
+   a disposición de terceros, total o parcialmente.
+c. Incorporar el Proyecto en portafolios públicos, repositorios públicos,
+   productos, servicios, cursos públicos o materiales promocionales.
+d. Modificar, adaptar o crear obras derivadas para publicarlas, distribuirlas
+   o presentarlas públicamente.
+e. Eliminar o alterar los avisos de autoría o titularidad incluidos en el
+   Proyecto.
+f. Afirmar o dar a entender que el usuario es autor o titular del Proyecto.
+
+3. TITULARIDAD Y RESERVA DE DERECHOS
+
+El Proyecto se licencia para los usos limitados descritos en la sección 1;
+no se vende ni se transfiere. El titular conserva todos los derechos,
+titularidades e intereses sobre el Proyecto. Todo derecho no concedido
+expresamente queda reservado.
+
+4. TERMINACIÓN
+
+La licencia termina automáticamente si el usuario incumple cualquiera de sus
+condiciones. Al terminarla, el usuario debe dejar de utilizar y distribuir
+el Proyecto y eliminar las copias que no esté autorizado a conservar según
+la legislación aplicable.
+
+5. AUSENCIA DE GARANTÍAS
+
+El Proyecto se proporciona "TAL CUAL", sin garantías expresas o implícitas,
+incluidas, entre otras, las garantías de comerciabilidad, idoneidad para un
+propósito particular y no infracción, en la medida permitida por la ley.
+
+6. LIMITACIÓN DE RESPONSABILIDAD
+
+En la medida permitida por la legislación aplicable, el titular no será
+responsable por daños indirectos, incidentales, especiales o consecuentes
+derivados del acceso o uso del Proyecto.
+
+7. PATENTES
+
+Esta licencia no concede una licencia de patente ni constituye evidencia de
+que exista una patente registrada sobre EcoGuide. Cualquier afirmación o
+protección de patente depende de los registros y requisitos legales
+aplicables.
+
+8. DISPOSICIONES GENERALES
+
+Esta licencia no es una licencia de código abierto estándar. Si alguna
+disposición se considera inaplicable, las disposiciones restantes
+continuarán vigentes en la medida permitida por la ley. Cualquier permiso
+adicional debe constar por escrito y estar autorizado por el titular.
+
+FIN DE LA LICENCIA
